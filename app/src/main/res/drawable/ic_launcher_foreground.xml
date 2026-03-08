@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Modern Minimalist Alarm Icon -->
+    <!-- Main Clock Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+
+    <!-- Inner Face (Cutout) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,54m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0" />
+
+    <!-- Modern Hands -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,36h2v18h-2z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,53l12,12l-1.4,1.4l-12,-12z" />
+
+    <!-- Modern Stylized Bells -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,34a8,8 0,0 1 8,-8l2,2a6,6 0,0 0 -6,6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,34a8,8 0,0 0 -8,-8l-2,2a6,6 0,0 1 6,6z" />
+
+    <!-- Center Pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>
